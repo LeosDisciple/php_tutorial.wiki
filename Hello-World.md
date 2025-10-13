@@ -17,7 +17,15 @@
     2. Define local path
     3. Clone
 
+# Connect XAMPP to local path
+1. XAMPP Control Panel: Apache / Config / Apache (httpd.conf)
+2. Adapt directory in following two places:
+```
+DocumentRoot "C:/xampp/htdocs"
+<Directory "C:/xampp/htdocs">
+```
+
 # Run app
 1. Start XAMPP
-2. Open page in browser: http://localhost/dashboard/
+2. Open page in browser: http://localhost/
     1. This shows the standard XAMPP welcome page

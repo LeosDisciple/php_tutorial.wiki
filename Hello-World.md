@@ -30,3 +30,23 @@ Tip: Use **/forward slashes/** in file paths (even on Windows)
 1. Start XAMPP
 2. Open page in browser: http://localhost/
     1. This shows the standard XAMPP welcome page
+
+# Work with IDE
+1. Start VS Code
+2. Open local directory: File / Open folder...
+3. Make change to index.php
+4. Save changes & refresh browser to see changes
+
+# Equip IDE with Git
+1. Download Git for Windows: https://git-scm.com/downloads/win
+2. Install Git for Windows
+    1. Option: "User Visual Studio Code as Git's default editor
+    2. Use all standard settings
+
+# Push first change
+1. Ctrl+Shift+G (Source control)
+2. Commit (with message)
+3. Sync (Push)
+4. Check in GitHub browser
+
+

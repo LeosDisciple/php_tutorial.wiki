@@ -24,6 +24,7 @@
 DocumentRoot "C:/xampp/htdocs"
 <Directory "C:/xampp/htdocs">
 ```
+Tip: Use **forward slashes** in file paths (even on Windows)
 
 # Run app
 1. Start XAMPP

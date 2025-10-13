@@ -1,23 +1,23 @@
 # Set up Repo
 1. Create new repo in GitHub (from browser)
-   a. -> Repositories / New
+    1. -> Repositories / New
 2. Add your first file to your repo (from browser)
-   a. "Add file" / "+Create new file"
-   b. Name file "index.php"
-   c. Add code:
+    1. "Add file" / "+Create new file"
+    2. Name file "index.php"
+    3. Add code & commit changes
 ```php
 <?php
   echo "Hello, World!";
 ?>
 ```
-# Clone Repo
-1. In GitHub client: File / Clone repository
-   a. Choose Repo
-   b. Define local path
-   c. Clone
 
+# Clone Repo
+1. In GitHub client: File / Clone repository 
+    1. Choose Repo
+    2. Define local path
+    3. Clone
 
 # Run app
 1. Start XAMPP
 2. Open page in browser: http://localhost/dashboard/
-   1. This shows the standard XAMPP welcome page
+    1. This shows the standard XAMPP welcome page

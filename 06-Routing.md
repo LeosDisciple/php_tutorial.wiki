@@ -1,3 +1,4 @@
+# Configure Apache for routing
 This represents the .htaccess file that routes the different server calls to the controller:
 ```apache
 # Enable URL rewriting
@@ -28,9 +29,7 @@ RewriteRule ^$ controller.php [QSA,L]
 RewriteRule ^(.+)$ controller.php?route=$1 [QSA,L,B]
 ```
 
-
-
-
+# Routing in PHP
 This is the code that reacts to the calls a reroutes them to a function handling the call:
 ```PHP
 <?php

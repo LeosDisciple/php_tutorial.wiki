@@ -1,4 +1,5 @@
 This represents the .htaccess file that routes the different server calls to the controller:
+```apache
 # Enable URL rewriting
 RewriteEngine On
 RewriteBase /
@@ -25,12 +26,13 @@ RewriteRule ^$ controller.php [QSA,L]
 # ---- Fallback: ANY other path goes to controller ----
 # $1 is the unmatched path (no leading slash). B escapes it for safety.
 RewriteRule ^(.+)$ controller.php?route=$1 [QSA,L,B]
-
+```
 
 
 
 
 This is the code that reacts to the calls a reroutes them to a function handling the call:
+```PHP
 <?php
 
 /* 
@@ -142,5 +144,5 @@ function route_unknown() {
 }
 
 ?>
-
+```
 
